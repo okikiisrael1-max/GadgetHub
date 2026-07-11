@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Yuyu+Short&display=swap');
+@import 'tailwindcss';
+*{
+  font-family: 'Inter', sans-serif;
+}
+:root{
+    --bg-clr: #F8FAFC;
+    --surface-clr: #FFFFFF;
+    --card-clr: #FFFFFF;
+    --main-clr: #10B981;   
+    --sub-main-clr: #0EA5A4;   
+    --accent-clr: #F59E0B;    
+    --deep-txt-clr: #0F172A; 
+    --txt-clr: #475569; 
+    --light-txt-clr: #94A3B8; 
+    --border-clr: #E2E8F0;
+    --shadow-clr: rgba(15, 23, 42, 0.08);
+    --success-clr: #22C55E;
+    --warning-clr: #F59E0B;
+    --error-clr: #EF4444;
+    --info-clr: #3B82F6;
+    --hover-main: #059669;
+    --hover-sub: #0F766E;
+    --gradient-clr: linear-gradient(135deg, #10B981 0%, #0EA5A4 100%);
+}
